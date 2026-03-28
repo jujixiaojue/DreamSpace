@@ -1,0 +1,140 @@
+{
+  "producthunt": [
+    {
+      "title": "Claude 3.5 Sonnet",
+      "desc": "Anthropic 最新 AI 模型，性能突破",
+      "badge": "hot",
+      "url": "https://www.anthropic.com"
+    },
+    {
+      "title": "OpenAI o1",
+      "desc": "推理能力大幅提升的新模型",
+      "badge": "trending",
+      "url": "https://openai.com"
+    },
+    {
+      "title": "Cursor IDE",
+      "desc": "AI 驱动的代码编辑器",
+      "badge": "new",
+      "url": "https://cursor.sh"
+    }
+  ],
+  "github": [
+    {
+      "title": "ollama",
+      "desc": "在本地运行大型语言模型",
+      "stars": "⭐ 45.2k",
+      "growth": "📈 +320 stars/day",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "title": "LangChain",
+      "desc": "LLM 应用开发框架",
+      "stars": "⭐ 88.5k",
+      "growth": "📈 +280 stars/day",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "title": "ComfyUI",
+      "desc": "Stable Diffusion 图形界面",
+      "stars": "⭐ 52.1k",
+      "growth": "📈 +250 stars/day",
+      "url": "https://github.com/comfyanonymous/ComfyUI"
+    },
+    {
+      "title": "vLLM",
+      "desc": "高效的 LLM 推理和服务框架",
+      "stars": "⭐ 28.3k",
+      "growth": "📈 +420 stars/day",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "title": "Qwen",
+      "desc": "阿里巴巴开源大语言模型",
+      "stars": "⭐ 15.8k",
+      "growth": "📈 +380 stars/day",
+      "url": "https://github.com/QwenLM/Qwen"
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "desc": "深度学习模型扩展规律研究",
+      "date": "2026-03-25",
+      "url": "https://arxiv.org"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "desc": "Transformer 架构基础论文",
+      "date": "2026-03-24",
+      "url": "https://arxiv.org"
+    },
+    {
+      "title": "Vision Transformers",
+      "desc": "计算机视觉中的 Transformer 应用",
+      "date": "2026-03-23",
+      "url": "https://arxiv.org"
+    }
+  ],
+  "hackernews": [
+    {
+      "title": "Show HN: 我用 AI 构建了一个完整的 SaaS",
+      "desc": "从想法到上线只用了 2 周",
+      "points": "👍 1.2k",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "title": "AI 模型的真实成本分析",
+      "desc": "训练和推理成本的详细计算",
+      "points": "👍 856",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "title": "开源 LLM 对比评测",
+      "desc": "Llama vs Mistral vs Qwen 性能对比",
+      "points": "👍 723",
+      "url": "https://news.ycombinator.com"
+    }
+  ],
+  "ainews": [
+    {
+      "title": "Google DeepMind 发布新突破",
+      "desc": "AlphaFold 3 预测蛋白质结构",
+      "date": "2026-03-25",
+      "url": "https://deepmind.google"
+    },
+    {
+      "title": "OpenAI 融资新一轮",
+      "desc": "估值突破 1000 亿美元",
+      "date": "2026-03-24",
+      "url": "https://openai.com"
+    },
+    {
+      "title": "中国 AI 芯片自主研发进展",
+      "desc": "国产 GPU 性能追赶国际水平",
+      "date": "2026-03-23",
+      "url": "https://www.baidu.com"
+    }
+  ],
+  "ideas": [
+    {
+      "title": "🎬 造梦空间",
+      "desc": "将梦境文字转化为 AI 生成的梦幻视频",
+      "badge": "new",
+      "url": "https://github.com"
+    },
+    {
+      "title": "🎨 AI 艺术生成",
+      "desc": "用 DALL-E / Midjourney 生成独特艺术作品",
+      "badge": "trending",
+      "url": "https://openai.com/dall-e"
+    },
+    {
+      "title": "🎵 AI 音乐创作",
+      "desc": "用 AI 生成背景音乐和配音",
+      "badge": "music",
+      "url": "https://www.soundraw.io"
+    }
+  ],
+  "lastUpdate": "2026-03-26T18:54:00"
+}

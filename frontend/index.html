@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>造梦空间 | Dream Space</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #2d1b4e 100%);
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: white;
+        overflow-x: hidden;
+      }
+      /* 星空背景动画 */
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-image: 
+          radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+          radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+          radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+          radial-gradient(2px 2px at 160px 120px, rgba(255,255,255,0.6), transparent),
+          radial-gradient(1px 1px at 230px 80px, #fff, transparent),
+          radial-gradient(2px 2px at 300px 150px, rgba(255,255,255,0.7), transparent),
+          radial-gradient(1px 1px at 370px 200px, #fff, transparent),
+          radial-gradient(2px 2px at 450px 50px, rgba(255,255,255,0.5), transparent);
+        background-size: 500px 300px;
+        animation: stars 100s linear infinite;
+        z-index: -1;
+      }
+      @keyframes stars {
+        from { background-position: 0 0; }
+        to { background-position: 500px 300px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
